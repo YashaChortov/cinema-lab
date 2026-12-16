@@ -1,0 +1,12 @@
+=== админ ====
+
+admin@cinema.local
+
+Cinema123!
+
+
+=== юзер ===
+
+yacha2005@mail.ru
+
+12345678
